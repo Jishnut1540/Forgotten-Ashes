@@ -1,6 +1,10 @@
 [gd_scene format=3 uid="uid://c4t47uj61wtu5"]
 
+<<<<<<< HEAD
 [node name="Counter" type="Panel" unique_id=751162223]
+=======
+[node name="Counter" type="Panel" unique_id=459794324]
+>>>>>>> 22f494905cfeb2a24b8a6dd1f91ee4a9a3d2c89b
 anchors_preset = 3
 anchor_left = 1.0
 anchor_top = 1.0
@@ -12,7 +16,11 @@ grow_horizontal = 0
 grow_vertical = 0
 size_flags_vertical = 8
 
+<<<<<<< HEAD
 [node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1980368278]
+=======
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=654461318]
+>>>>>>> 22f494905cfeb2a24b8a6dd1f91ee4a9a3d2c89b
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -20,7 +28,11 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
+<<<<<<< HEAD
 [node name="Label" type="Label" parent="HBoxContainer" unique_id=1489937383]
+=======
+[node name="Label" type="Label" parent="HBoxContainer" unique_id=1510698035]
+>>>>>>> 22f494905cfeb2a24b8a6dd1f91ee4a9a3d2c89b
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 1

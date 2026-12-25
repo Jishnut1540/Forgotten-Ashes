@@ -4,7 +4,11 @@
 
 [sub_resource type="Theme" id="Theme_1xn0x"]
 
+<<<<<<< HEAD
 [node name="ApiKeyPrompt" type="PopupPanel" unique_id=836299627]
+=======
+[node name="ApiKeyPrompt" type="PopupPanel" unique_id=2080847954]
+>>>>>>> 22f494905cfeb2a24b8a6dd1f91ee4a9a3d2c89b
 oversampling_override = 1.0
 title = "API key configuration"
 initial_position = 1
@@ -14,7 +18,11 @@ content_scale_aspect = 4
 content_scale_stretch = 1
 theme = SubResource("Theme_qedjm")
 
+<<<<<<< HEAD
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1237780907]
+=======
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=946732787]
+>>>>>>> 22f494905cfeb2a24b8a6dd1f91ee4a9a3d2c89b
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -28,10 +36,17 @@ size_flags_horizontal = 4
 size_flags_vertical = 4
 theme = SubResource("Theme_1xn0x")
 
+<<<<<<< HEAD
 [node name="HBoxContainerTop" type="HBoxContainer" parent="VBoxContainer" unique_id=386498710]
 layout_mode = 2
 
 [node name="LineEdit" type="LineEdit" parent="VBoxContainer/HBoxContainerTop" unique_id=128167783]
+=======
+[node name="HBoxContainerTop" type="HBoxContainer" parent="VBoxContainer" unique_id=627842328]
+layout_mode = 2
+
+[node name="LineEdit" type="LineEdit" parent="VBoxContainer/HBoxContainerTop" unique_id=1860097474]
+>>>>>>> 22f494905cfeb2a24b8a6dd1f91ee4a9a3d2c89b
 custom_minimum_size = Vector2(200, 25)
 layout_mode = 2
 size_flags_horizontal = 6
@@ -40,16 +55,27 @@ placeholder_text = "Provide Your Wakatime API Key"
 expand_to_text_length = true
 secret = true
 
+<<<<<<< HEAD
 [node name="ShowButton" type="Button" parent="VBoxContainer/HBoxContainerTop" unique_id=123895122]
+=======
+[node name="ShowButton" type="Button" parent="VBoxContainer/HBoxContainerTop" unique_id=790049346]
+>>>>>>> 22f494905cfeb2a24b8a6dd1f91ee4a9a3d2c89b
 layout_mode = 2
 size_flags_horizontal = 6
 size_flags_vertical = 4
 text = "Show"
 
+<<<<<<< HEAD
 [node name="HBoxContainerBottom" type="HBoxContainer" parent="VBoxContainer" unique_id=1595996075]
 layout_mode = 2
 
 [node name="SubmitButton" type="Button" parent="VBoxContainer/HBoxContainerBottom" unique_id=2103092020]
+=======
+[node name="HBoxContainerBottom" type="HBoxContainer" parent="VBoxContainer" unique_id=1392466660]
+layout_mode = 2
+
+[node name="SubmitButton" type="Button" parent="VBoxContainer/HBoxContainerBottom" unique_id=1724140302]
+>>>>>>> 22f494905cfeb2a24b8a6dd1f91ee4a9a3d2c89b
 layout_mode = 2
 size_flags_horizontal = 6
 size_flags_vertical = 0
