@@ -1,8 +1,8 @@
 extends CharacterBody2D
 
 
-const SPEED = 150.0
-const JUMP_VELOCITY = -200.0
+const SPEED = 300.0
+const JUMP_VELOCITY = -600.0
 
 
 #func _physics_process(delta: float) -> void:
@@ -26,7 +26,7 @@ const JUMP_VELOCITY = -200.0
 func _physics_process(delta: float) -> void:
 	#gravity
 	if not is_on_floor():
-		velocity += get_gravity() * delta
+		velocity += get_gravity() * delta *1.25
 	
 	#Jumps	
 	if Input.is_action_just_pressed("ui_accept") and is_on_floor():
