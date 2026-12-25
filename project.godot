@@ -11,9 +11,9 @@ config_version=5
 [application]
 
 config/name="Forgotten-Ashes"
-run/main_scene="uid://c1iduglcqgbn1"
+run/main_scene="uid://ds4froq56xtth"
 config/features=PackedStringArray("4.8", "GL Compatibility")
-config/icon="res://icon.svg"
+config/icon="res://Assets/icon.svg"
 
 [display]
 
