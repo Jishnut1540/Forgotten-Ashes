@@ -10,7 +10,9 @@ distance = -200.0
 [node name="Player" parent="." unique_id=994633754 instance=ExtResource("1_apq7h")]
 position = Vector2(260, 89)
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=1186440915]
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=1186440915]
+position = Vector2(-260, -89)
+position_smoothing_enabled = true
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=358495951]
 
