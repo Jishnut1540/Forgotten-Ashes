@@ -1,3 +1,39 @@
 [gd_scene format=3 uid="uid://v8syfpytdhs6"]
 
+[ext_resource type="Texture2D" uid="uid://bjxlwtikfd7rx" path="res://Assets/tilesetbase.png" id="1_3hls8"]
+[ext_resource type="PackedScene" uid="uid://cc6r22yhre4v5" path="res://Scenes/player.tscn" id="2_hbghi"]
+[ext_resource type="Script" uid="uid://dleip6yomx437" path="res://killzone.gd" id="3_hn12h"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ww4xk"]
+texture = ExtResource("1_3hls8")
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16.124336, 0.49461174, 15.926489, 0.19784355, 16.124334, 16.124334, -15.827568, 16.025412)
+
+[sub_resource type="TileSet" id="TileSet_apq7h"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_ww4xk")
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_hn12h"]
+
 [node name="Level_1" type="Node2D" unique_id=1708497910]
+
+[node name="TileMap" type="TileMap" parent="." unique_id=124785257]
+tile_set = SubResource("TileSet_apq7h")
+format = 2
+layer_0/tile_data = PackedInt32Array(1048576, 0, 0, 1048578, 0, 0, 1048580, 0, 0, 1048582, 0, 0, 1048584, 0, 0, 851980, 0, 0, 851982, 0, 0, 786449, 0, 0, 786451, 0, 0, 524311, 0, 0, 524313, 0, 0, 524301, 0, 0, 983064, 0, 0, 983065, 0, 0, 983066, 0, 0, 983067, 0, 0, 983068, 0, 0, 196643, 0, 0, 458783, 0, 0, 262188, 0, 0, 262189, 0, 0, 262190, 0, 0, 393265, 0, 0, 393266, 0, 0)
+
+[node name="Player" parent="." unique_id=994633754 instance=ExtResource("2_hbghi")]
+position = Vector2(85, 58)
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=320423538]
+position_smoothing_enabled = true
+
+[node name="Area2D" type="Area2D" parent="." unique_id=360038572]
+script = ExtResource("3_hn12h")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=285775397]
+position = Vector2(263, 392)
+shape = SubResource("WorldBoundaryShape2D_hn12h")
+
+[connection signal="body_entered" from="Area2D" to="Player" method="_on_area_2d_body_entered"]

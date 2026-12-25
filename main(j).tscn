@@ -1,20 +1,32 @@
 [gd_scene format=3 uid="uid://c1iduglcqgbn1"]
 
 [ext_resource type="PackedScene" uid="uid://cc6r22yhre4v5" path="res://Scenes/player.tscn" id="1_apq7h"]
+[ext_resource type="Script" uid="uid://c3r0xqbloqf0c" path="res://Scripts/area_2d.gd" id="2_ww4xk"]
 
-[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_cvnsp"]
-distance = -200.0
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_ww4xk"]
+distance = -212.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cs6ja"]
+size = Vector2(75, 97)
 
 [node name="Main(J)" type="Node2D" unique_id=2095138990]
 
 [node name="Player" parent="." unique_id=994633754 instance=ExtResource("1_apq7h")]
-position = Vector2(260, 89)
+position = Vector2(-3, 102)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1186440915]
-position = Vector2(-260, -89)
 position_smoothing_enabled = true
 
-[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=358495951]
+[node name="StaticBody2D3" type="StaticBody2D" parent="." unique_id=245084129]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=785456311]
-shape = SubResource("WorldBoundaryShape2D_cvnsp")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3" unique_id=688571727]
+shape = SubResource("WorldBoundaryShape2D_ww4xk")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=2083366205]
+script = ExtResource("2_ww4xk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1994306677]
+position = Vector2(235, 146)
+shape = SubResource("RectangleShape2D_cs6ja")
+
+[connection signal="body_entered" from="Area2D" to="Player" method="_on_area_2d_body_entered"]
