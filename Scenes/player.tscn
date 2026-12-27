@@ -20,3 +20,8 @@ shape = SubResource("CapsuleShape2D_ww4xk")
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1532100677]
 position_smoothing_enabled = true
 position_smoothing_speed = 10.0
+
+[node name="dash" type="Timer" parent="." unique_id=812867813]
+wait_time = 0.25
+
+[connection signal="timeout" from="dash" to="." method="_on_timer_timeout"]
