@@ -6,7 +6,7 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_jokqx"]
 size = Vector2(8, 35)
 
-[node name="slime" type="CharacterBody2D" unique_id=993112799 groups=["player"]]
+[node name="slime" type="CharacterBody2D" unique_id=993112799]
 script = ExtResource("1_swwnm")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1296268079]
