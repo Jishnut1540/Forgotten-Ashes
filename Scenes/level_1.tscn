@@ -89,5 +89,5 @@ position = Vector2(4785, 1093)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="killzone" unique_id=1049333835]
 shape = SubResource("WorldBoundaryShape2D_kry3j")
 
-[node name="slime" parent="." unique_id=820184200 instance=ExtResource("4_7p6j4")]
-position = Vector2(570, 547)
+[node name="slime" parent="." unique_id=993112799 instance=ExtResource("4_7p6j4")]
+position = Vector2(1075, 550)
