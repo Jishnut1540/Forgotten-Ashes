@@ -1,15 +1,18 @@
 extends CharacterBody2D
 
 
-const SPEED = 300.0
+const SPEED = 150.0
 const JUMP_VELOCITY = -600.0
 var dash_speed = 700.0
 var double_jump_counter = 1
 var last_direction = 1 
 var air_dash = 1
 var is_dashing = false
-@onready var sprite: Sprite2D = $Sprite2D
+var is_attacking = false
+#@onready var sprite: Sprite2D = $Sprite2D
+@onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 @onready var dash: Timer = $dash
+@onready var attack: Timer = $attack
 
 
 func _physics_process(delta: float) -> void:
@@ -39,13 +42,17 @@ func _physics_process(delta: float) -> void:
 		if direction:
 			velocity.x = direction * SPEED
 			if direction > 0:
-				sprite.flip_h = false
+				#sprite.flip_h = false
+				animated_sprite.flip_h = false
 			else:
-				sprite.flip_h = true
+				#sprite.flip_h = true
+				animated_sprite.flip_h = true
 			last_direction = direction
 		else:
 			velocity.x = move_toward(velocity.x, 0, SPEED)
 		
+		
+		# dashing
 		if Input.is_action_just_pressed("dash"):
 			if is_on_floor() or air_dash > 0:
 				if not is_on_floor():
@@ -57,8 +64,31 @@ func _physics_process(delta: float) -> void:
 				else:
 					velocity.x = last_direction * dash_speed
 		
+		# attack
+		if Input.is_action_just_pressed("attack"):
+			is_attacking = true
+			attack.start()
+					
+		# animation
+		if not is_attacking:
+			if not is_dashing:
+				if not is_on_floor():
+					animated_sprite.play("jump")
+				elif direction != 0:
+					animated_sprite.play("walk")
+				else:
+					animated_sprite.play("idle")
+			else:
+				animated_sprite.play("dash")
+		else:
+			animated_sprite.play("attack")
 	move_and_slide()
 
 
-func _on_timer_timeout() -> void:
+
+func _on_attack_timeout() -> void:
+	is_attacking = false
+
+
+func _on_dash_timeout() -> void:
 	is_dashing = false
