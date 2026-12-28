@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://hqqopttum2pr"]
+
+[ext_resource type="Script" uid="uid://bje8483kkc33k" path="res://Scripts/hitzone.gd" id="1_ocvdt"]
+
+[node name="hitzone" type="Area2D" unique_id=1643014485]
+script = ExtResource("1_ocvdt")
+
+[node name="hit_time" type="Timer" parent="." unique_id=1488555543]
+one_shot = true
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]
+[connection signal="timeout" from="hit_time" to="." method="_on_hit_time_timeout"]

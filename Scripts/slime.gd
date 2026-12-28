@@ -2,14 +2,21 @@ extends CharacterBody2D
 
 
 var Speed = 100.0
-var direction = 1
 var left_collider 
 var right_collider
+var direction = 0
+var hp = 3
 
 @onready var ray_cast_down_left: RayCast2D = $RayCastDownLeft
 @onready var ray_cast_down_right: RayCast2D = $RayCastDownRight
 @onready var ray_cast_left: RayCast2D = $RayCastLeft
 @onready var ray_cast_right: RayCast2D = $RayCastRight
+@onready var sprite: Sprite2D = $Sprite2D
+@onready var hit_box: CollisionShape2D = $hitzone/hit_box
+
+
+
+
 
 func is_wall(ray: RayCast2D) -> bool:
 	if not ray.is_colliding():
@@ -19,13 +26,18 @@ func is_wall(ray: RayCast2D) -> bool:
 
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
+	if sprite.flip_h == true:
+		direction = 1
+	else:
+		direction = -1
 	if not is_on_floor():
 		velocity += get_gravity() * delta
 	if not ray_cast_down_left.is_colliding() or is_wall(ray_cast_left):
 		direction = 1
+		sprite.flip_h = true
 	elif not ray_cast_down_right.is_colliding() or is_wall(ray_cast_right):
 		direction = -1
-	
+		sprite.flip_h = false
 	velocity.x =  direction * Speed
 
 	move_and_slide()
