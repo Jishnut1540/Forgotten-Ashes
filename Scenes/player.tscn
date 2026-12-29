@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dbj70q05d5krx" path="res://Scripts/player.gd" id="1_v0iea"]
 [ext_resource type="Texture2D" uid="uid://csoytoq2wmtaj" path="res://Assets/male_hero_template.png" id="2_cvnsp"]
+[ext_resource type="Script" uid="uid://2la64h2a3m1o" path="res://Scripts/camera.gd" id="3_6t5aa"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_6t5aa"]
 atlas = ExtResource("2_cvnsp")
@@ -482,6 +483,7 @@ shape = SubResource("CapsuleShape2D_ww4xk")
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1532100677]
 position_smoothing_enabled = true
 position_smoothing_speed = 10.0
+script = ExtResource("3_6t5aa")
 
 [node name="dash" type="Timer" parent="." unique_id=812867813]
 wait_time = 0.25
