@@ -11,6 +11,7 @@ size = Vector2(10, 35)
 size = Vector2(8, 33)
 
 [node name="slime" type="CharacterBody2D" unique_id=993112799]
+disable_mode = 2
 script = ExtResource("1_swwnm")
 
 [node name="hitzone" parent="." unique_id=1643014485 instance=ExtResource("3_aiwxb")]

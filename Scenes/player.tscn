@@ -465,8 +465,8 @@ radius = 5.0
 height = 32.0
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_aiwxb"]
-radius = 16.0
-height = 38.0
+radius = 21.0
+height = 46.0
 
 [node name="Player" type="CharacterBody2D" unique_id=994633754 groups=["player"]]
 script = ExtResource("1_v0iea")
@@ -493,14 +493,14 @@ wait_time = 0.5
 monitoring = false
 
 [node name="right" type="CollisionShape2D" parent="attack_right" unique_id=1150240004]
-position = Vector2(32, -5)
+position = Vector2(27, -2)
 shape = SubResource("CapsuleShape2D_aiwxb")
 
 [node name="attack_left" type="Area2D" parent="." unique_id=1827998521 groups=["player_attack_left"]]
 monitoring = false
 
 [node name="left" type="CollisionShape2D" parent="attack_left" unique_id=117723810]
-position = Vector2(-32, -4)
+position = Vector2(-28, -3)
 shape = SubResource("CapsuleShape2D_aiwxb")
 
 [connection signal="timeout" from="dash" to="." method="_on_dash_timeout"]

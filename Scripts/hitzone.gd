@@ -35,5 +35,12 @@ func _on_body_exited(body: Node2D) -> void:
 
 func _on_area_entered(area: Area2D) -> void:
 	if area.is_in_group("player_attack_left") or area.is_in_group("player_attack_right"):
+		var player := area.get_parent()
+		if player.hit_this_swing:
+			return
+
+		player.hit_this_swing = true
 		slime.hp -= 1
-		print("damage",slime.hp)
+		if slime.hp <= 0: 
+			slime.queue_free()
+		print("damage ", slime.hp)
