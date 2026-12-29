@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://bfos2kcw3gk18"]
+
+[ext_resource type="Texture2D" uid="uid://d3ick8fumkjke" path="res://Assets/free-sky-with-clouds-background-pixel-art-set/Clouds/Clouds 1/1.png" id="1_0fu0p"]
+[ext_resource type="Texture2D" uid="uid://c51l5kvstjvmt" path="res://Assets/free-sky-with-clouds-background-pixel-art-set/Clouds/Clouds 1/2.png" id="2_kdo1h"]
+[ext_resource type="Texture2D" uid="uid://b0vrvo78h1a0s" path="res://Assets/free-sky-with-clouds-background-pixel-art-set/Clouds/Clouds 1/3.png" id="3_y7niy"]
+[ext_resource type="Texture2D" uid="uid://cnh7gvcnya5ru" path="res://Assets/free-sky-with-clouds-background-pixel-art-set/Clouds/Clouds 1/4.png" id="4_ibr08"]
+
+[node name="ParallaxBackground" type="ParallaxBackground" unique_id=1094770783]
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="." unique_id=1949057191]
+motion_scale = Vector2(0, 0)
+motion_mirroring = Vector2(645, 363)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer" unique_id=1554941054]
+scale = Vector2(4, 4)
+texture = ExtResource("1_0fu0p")
+centered = false
+
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="." unique_id=1128523151]
+motion_scale = Vector2(0.1, 0.1)
+motion_mirroring = Vector2(645, 2000)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer2" unique_id=1137961087]
+scale = Vector2(1.13, 1.13)
+texture = ExtResource("2_kdo1h")
+centered = false
+
+[node name="ParallaxLayer3" type="ParallaxLayer" parent="." unique_id=1258123290]
+motion_scale = Vector2(0.1, 0.1)
+motion_mirroring = Vector2(645, 363)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer3" unique_id=1357579844]
+scale = Vector2(1.13, 1.13)
+texture = ExtResource("3_y7niy")
+centered = false
+
+[node name="ParallaxLayer4" type="ParallaxLayer" parent="." unique_id=2004232244]
+motion_scale = Vector2(0.2, 0.2)
+motion_mirroring = Vector2(645, 2000)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer4" unique_id=58324100]
+scale = Vector2(1.13, 1.13)
+texture = ExtResource("4_ibr08")
+centered = false
