@@ -13,7 +13,8 @@ var is_attacking = false
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 @onready var dash: Timer = $dash
 @onready var attack: Timer = $attack
-
+@onready var attack_left: Area2D = $attack_left
+@onready var attack_right: Area2D = $attack_right
 
 func _physics_process(delta: float) -> void:
 	#gravity
@@ -67,6 +68,20 @@ func _physics_process(delta: float) -> void:
 		# attack
 		if Input.is_action_just_pressed("attack"):
 			is_attacking = true
+			if direction != 0:
+				if direction > 0:
+					attack_right.monitoring = true
+					attack_left.monitoring = false
+				elif direction < 0:
+					attack_right.monitoring = false
+					attack_left.monitoring = true
+			else:
+				if last_direction > 0:
+					attack_right.monitoring = true
+					attack_left.monitoring = false
+				elif last_direction < 0:
+					attack_right.monitoring = false
+					attack_left.monitoring = true
 			attack.start()
 					
 		# animation
@@ -88,7 +103,9 @@ func _physics_process(delta: float) -> void:
 
 func _on_attack_timeout() -> void:
 	is_attacking = false
-
+	attack_right.monitoring = false
+	attack_left.monitoring = false
+	
 
 func _on_dash_timeout() -> void:
 	is_dashing = false

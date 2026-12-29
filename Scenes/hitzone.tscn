@@ -8,6 +8,7 @@ script = ExtResource("1_ocvdt")
 [node name="hit_time" type="Timer" parent="." unique_id=1488555543]
 one_shot = true
 
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="body_exited" from="." to="." method="_on_body_exited"]
 [connection signal="timeout" from="hit_time" to="." method="_on_hit_time_timeout"]

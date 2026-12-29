@@ -20,9 +20,6 @@ func _on_body_entered(body: Node2D) -> void:
 		Global.health -= 1
 		print(Global.health)
 		is_hitting = true
-	elif (body.is_in_group("player_attack_left") and slime.sprite.flip_h) or (body.is_in_group("player_attack_right") and not slime.sprite.flip_h):
-		slime.hp -= 1
-		print(slime.hp)
 
 
 func _on_hit_time_timeout() -> void:
@@ -34,3 +31,9 @@ func _on_hit_time_timeout() -> void:
 func _on_body_exited(body: Node2D) -> void:
 	is_hitting = false
 	hit_time.stop()
+
+
+func _on_area_entered(area: Area2D) -> void:
+	if area.is_in_group("player_attack_left") or area.is_in_group("player_attack_right"):
+		slime.hp -= 1
+		print("damage",slime.hp)

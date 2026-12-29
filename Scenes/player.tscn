@@ -489,11 +489,17 @@ wait_time = 0.25
 [node name="attack" type="Timer" parent="." unique_id=1329632598]
 wait_time = 0.5
 
-[node name="attack_right" type="CollisionShape2D" parent="." unique_id=1150240004 groups=["player_attack_right"]]
+[node name="attack_right" type="Area2D" parent="." unique_id=135812250 groups=["player_attack_right"]]
+monitoring = false
+
+[node name="right" type="CollisionShape2D" parent="attack_right" unique_id=1150240004]
 position = Vector2(32, -5)
 shape = SubResource("CapsuleShape2D_aiwxb")
 
-[node name="attack_left" type="CollisionShape2D" parent="." unique_id=117723810 groups=["player_attack_left"]]
+[node name="attack_left" type="Area2D" parent="." unique_id=1827998521 groups=["player_attack_left"]]
+monitoring = false
+
+[node name="left" type="CollisionShape2D" parent="attack_left" unique_id=117723810]
 position = Vector2(-32, -4)
 shape = SubResource("CapsuleShape2D_aiwxb")
 

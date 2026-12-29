@@ -13,6 +13,8 @@ var hp = 3
 @onready var ray_cast_right: RayCast2D = $RayCastRight
 @onready var sprite: Sprite2D = $Sprite2D
 @onready var hit_box: CollisionShape2D = $hitzone/hit_box
+@onready var hitzone: Area2D = $hitzone
+@onready var slime: CharacterBody2D = $"."
 
 
 
@@ -39,5 +41,6 @@ func _physics_process(delta: float) -> void:
 		direction = -1
 		sprite.flip_h = false
 	velocity.x =  direction * Speed
+	
 
 	move_and_slide()
