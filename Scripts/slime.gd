@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 
-var Speed = 100.0
+var Speed = 65.0
 var left_collider 
 var right_collider
 var hp = 3

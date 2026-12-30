@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://hqqopttum2pr"]
 
-[ext_resource type="Script" uid="uid://bje8483kkc33k" path="res://Scripts/hitzone.gd" id="1_ocvdt"]
+[ext_resource type="Script" uid="uid://bje8483kkc33k" path="res://Scripts/slime_hitzone.gd" id="1_ocvdt"]
 
 [node name="hitzone" type="Area2D" unique_id=1643014485]
 script = ExtResource("1_ocvdt")

@@ -34,8 +34,9 @@ func _on_body_exited(body: Node2D) -> void:
 
 
 func _on_area_entered(area: Area2D) -> void:
-	if area.is_in_group("player_attack_left") or area.is_in_group("player_attack_right"):
-		var player := area.get_parent()
+	var player := area.get_parent()
+	if (area.is_in_group("player_attack_left") and player.animated_sprite.flip_h )or (area.is_in_group("player_attack_right") and not player.animated_sprite.flip_h):
+		
 		if player.hit_this_swing:
 			return
 
