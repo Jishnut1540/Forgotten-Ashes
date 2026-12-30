@@ -10,7 +10,7 @@ size = Vector2(10, 35)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_jokqx"]
 size = Vector2(8, 33)
 
-[node name="slime" type="CharacterBody2D" unique_id=993112799]
+[node name="slime" type="CharacterBody2D" unique_id=993112799 groups=["slime"]]
 disable_mode = 2
 script = ExtResource("1_swwnm")
 
@@ -32,13 +32,13 @@ position = Vector2(21, 18)
 target_position = Vector2(0, 12)
 
 [node name="RayCastLeft" type="RayCast2D" parent="." unique_id=1213186500]
-position = Vector2(-5, 20)
-target_position = Vector2(-12, 0)
+position = Vector2(0, 20)
+target_position = Vector2(-15, 0)
 hit_from_inside = true
 
 [node name="RayCastRight" type="RayCast2D" parent="." unique_id=82416444]
-position = Vector2(14, 20)
-target_position = Vector2(10, 0)
+position = Vector2(0, 20)
+target_position = Vector2(21, 0)
 hit_from_inside = true
 
 [node name="physics_box" type="CollisionShape2D" parent="." unique_id=533941254]

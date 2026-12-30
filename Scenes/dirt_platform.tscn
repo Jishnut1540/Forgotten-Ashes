@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bgi6jkah8urs"]
+
+[ext_resource type="Texture2D" uid="uid://7wux8s2d2nlj" path="res://Assets/Tileset_pack/Grass_tileset.png" id="1_0mkj3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1e32l"]
+size = Vector2(90, 29)
+
+[node name="Platform_1" type="AnimatableBody2D" unique_id=734822403]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1728361040]
+texture = ExtResource("1_0mkj3")
+region_enabled = true
+region_rect = Rect2(0, 127.1167, 96.37566, 32.74727)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=998528654]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_1e32l")

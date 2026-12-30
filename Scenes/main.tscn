@@ -5,7 +5,6 @@
 [ext_resource type="PackedScene" uid="uid://c235o08dlsk48" path="res://Scenes/change_level.tscn" id="3_jjvhh"]
 [ext_resource type="Texture2D" uid="uid://bhjj3jwc0573p" path="res://Assets/icon.svg" id="4_kry3j"]
 [ext_resource type="PackedScene" uid="uid://cermfohrlwc1j" path="res://Scenes/killzone.tscn" id="5_kry3j"]
-[ext_resource type="PackedScene" uid="uid://bxomiawnekqww" path="res://Scenes/slime.tscn" id="6_21xkr"]
 [ext_resource type="PackedScene" uid="uid://bfos2kcw3gk18" path="res://Scenes/parallax_background_1.tscn" id="7_6bp64"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8gbba"]
@@ -105,11 +104,5 @@ texture = ExtResource("4_kry3j")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="killzone" unique_id=1657758521]
 shape = SubResource("WorldBoundaryShape2D_6bp64")
-
-[node name="slime" parent="." unique_id=993112799 instance=ExtResource("6_21xkr")]
-position = Vector2(249, -40)
-
-[node name="slime2" parent="." unique_id=163644302 instance=ExtResource("6_21xkr")]
-position = Vector2(-158, -42)
 
 [node name="ParallaxBackground" parent="." unique_id=1094770783 instance=ExtResource("7_6bp64")]
