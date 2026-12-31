@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://hqqopttum2pr" path="res://Scenes/hitzone.tscn" id="3_aiwxb"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_aiwxb"]
-size = Vector2(10, 35)
+size = Vector2(20, 36)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_jokqx"]
 size = Vector2(8, 33)
@@ -18,6 +18,7 @@ script = ExtResource("1_swwnm")
 position = Vector2(1, 6.5)
 
 [node name="hit_box" type="CollisionShape2D" parent="hitzone" unique_id=1590531849]
+position = Vector2(1, -0.5)
 shape = SubResource("RectangleShape2D_aiwxb")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1296268079]
@@ -33,12 +34,12 @@ target_position = Vector2(0, 12)
 
 [node name="RayCastLeft" type="RayCast2D" parent="." unique_id=1213186500]
 position = Vector2(0, 20)
-target_position = Vector2(-15, 0)
+target_position = Vector2(-18, 0)
 hit_from_inside = true
 
 [node name="RayCastRight" type="RayCast2D" parent="." unique_id=82416444]
 position = Vector2(0, 20)
-target_position = Vector2(21, 0)
+target_position = Vector2(22, 0)
 hit_from_inside = true
 
 [node name="physics_box" type="CollisionShape2D" parent="." unique_id=533941254]

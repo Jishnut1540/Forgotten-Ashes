@@ -43,7 +43,7 @@ func _physics_process(delta: float) -> void:
 	speed = Sprint_speed if is_sprinting else SPEED
 	
 	#Input directions
-	if not is_dashing:
+	if not is_dashing and not is_attacking:
 		var direction := Input.get_axis("move_left","move_right")
 		if direction:
 			velocity.x = direction * speed
@@ -60,7 +60,7 @@ func _physics_process(delta: float) -> void:
 		
 		# dashing
 		if Input.is_action_just_pressed("dash"):
-			if is_on_floor() or air_dash > 0:
+			if is_on_floor() or air_dash > 0 :
 				if not is_on_floor():
 					air_dash = 0
 				dash.start()
@@ -72,6 +72,7 @@ func _physics_process(delta: float) -> void:
 		
 		# attack
 		if Input.is_action_just_pressed("attack"):
+			velocity.x = 0
 			is_attacking = true
 			hit_this_swing = false
 			if direction != 0:

@@ -34,12 +34,13 @@ func _physics_process(delta: float) -> void:
 	
 	if not is_on_floor():
 		velocity += get_gravity() * delta
-	if (not ray_cast_down_left.is_colliding() or is_wall(ray_cast_left)) and direction < 0:
+	if direction < 0 and (not ray_cast_down_left.is_colliding() or is_wall(ray_cast_left)) :
 		direction = 1
 		sprite.flip_h = true
-	elif (not ray_cast_down_right.is_colliding() or is_wall(ray_cast_right)) and direction > 0:
+	elif direction > 0 and (not ray_cast_down_right.is_colliding() or is_wall(ray_cast_right)) :
 		direction = -1
 		sprite.flip_h = false
+	
 	velocity.x =  direction * Speed
 	
 
